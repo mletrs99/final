@@ -121,3 +121,61 @@ body {
     background-color: #9b6f88;
     color: #5A384B;
 }   
+
+/* Mobile View */
+@media screen and (max-width: 768px) {
+
+    .home-header {
+        padding: 60px 15px;
+        margin: 0;
+    }
+
+    .home-header h1 {
+        font-size: 38px;
+        margin: 0;
+        letter-spacing: 1px;
+    }
+
+    .home-header h2 {
+        font-size: 30px;
+        margin: 0;
+    }
+
+    .home-header h3 {
+        font-size: 24px;
+        margin: 10px 0;
+    }
+
+    .home-header pre {
+        font-size: 6px;
+        letter-spacing: 0;
+        margin: 15px 0;
+        overflow: hidden;
+    }
+
+    .project-header {
+        padding: 15px;
+        margin: 0;
+    }
+
+    .project-header h1 {
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+
+    .project-header h2 {
+        font-size: 26px;
+    }
+
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        padding: 10px;
+        margin: 0;
+    }
+}

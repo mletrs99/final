@@ -169,3 +169,56 @@
     color: #c4c994;
     text-decoration: underline;
 }
+
+/* Mobile View */
+@media screen and (max-width: 768px) {
+
+    .general h1 {
+        font-size: 26px;
+        letter-spacing: 1px;
+        margin: 20px 10px 5px;
+    }
+
+    .general h2 {
+        font-size: 24px;
+        margin: 5px 15px;
+    }
+
+    .project-qr {
+        position: static;
+        text-align: center;
+        margin: 15px 0;
+    }
+
+    .project-qr button {
+        font-size: 12px;
+        padding: 8px 15px;
+    }
+
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .gallery figure {
+        width: 95%;
+    }
+
+    .gallery img, .gallery video {
+        height: auto;
+    }
+
+    .gallery figcaption {
+        font-size: 24px;
+    }
+
+    #lightbox, #qrModal {
+        max-width: 85vw;
+    }
+
+    #imageTitle {
+        font-size: 20px;
+    }
+}
