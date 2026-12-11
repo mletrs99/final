@@ -153,6 +153,11 @@ body {
         overflow: hidden;
     }
 
+    .project-header h3 {
+    font-size: 26px;
+    letter-spacing: 1px;
+    }
+
     .project-header {
         padding: 15px;
         margin: 0;
