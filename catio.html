@@ -1,0 +1,112 @@
+<!--
+    Emelly Torres
+    CS 310
+    Final Project
+    Slide 2
+-->
+
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> ૮꒰ ˶• ༝ •˶꒱ა ♡ </title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="general.css">
+
+    </head>
+
+    <body>
+        <header class="project-header">
+            <h1>Web Development Review</h1>
+            <h2>By: Emelly Torres</h2>
+            <p>
+
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹                       
+            </p>
+        </header>
+
+        <nav class="nav">
+            <a href="index.html">Introduction</a>
+            <a href="catio.html">The Catio</a> <!--The Catio-->
+            <a href="glbloader.html">Glb Loader</a>
+            <a href="tictactoe.html">Tic Tac Toe</a>
+            <a href="flightpath.html">Flight Path</a>
+            <a href="conclusion.html">Conclusion</a>
+        </nav>
+
+        <main class="general">
+            <section>
+                <div>
+                    <div class="general">
+
+                        <div class="project-intro">
+                            <h1>The Catio - HTML, CSS & JavaScript</h1>
+
+                            <h2>
+                                The Catio was my introduction to web development,
+                                where I learned how to structure, style, and
+                                incorporate interactive elements into a multi-page website.
+                            </h2>
+                        </div>
+
+                        <div class="project-qr">
+                            <button onclick="document.getElementById('qrModal').showModal()">
+                                Explore Project
+                            </button>
+                        </div>
+
+                        <hr>
+
+                    </div>
+
+                    <div class="gallery">
+                        <figure>
+                            <img src="photos/catio-home.png" alt="Homepage">
+                            <figcaption>‧₊ ˚  ⊹ ࣭  The Catio Homepage  . ₊ ⊹ .₊๋</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="photos/catio-code1.png" alt="Html example">
+                            <figcaption>‧₊ ˚  ⊹ ࣭  Html example - homepage  . ₊ ⊹ .₊๋</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="photos/catio-code2.png" alt="Css example">
+                            <figcaption>‧₊ ˚  ⊹ ࣭  CSS Example - homepage  . ₊ ⊹ .₊๋</figcaption>
+                        </figure>
+                        
+                        <figure>
+                            <img src="photos/catio-form.png" alt="Reservation form">
+                            <figcaption>‧₊ ˚  ⊹ ࣭  Reservation Submission Form  . ₊ ⊹ .₊๋</figcaption>
+                        </figure>
+
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <dialog id="lightbox">
+            <button onclick="lightbox.close()" aria-label="Close">✕</button>
+            <h2 id="imageTitle"></h2>
+            <img id="enlargedImage" alt="">
+        </dialog>
+
+        <dialog id="qrModal">
+            <button onclick="document.getElementById('qrModal').close()">
+                ✕
+            </button>
+
+            <h2>Explore The Catio!</h2>
+
+            <a href="https://mletrs99.github.io/thecatio/" target="_blank" rel="noopener">
+                <img src="photos/catio-qr.png" alt="The Catio QR Code">
+                <p>Click or scan to explore!</p>
+            </a>
+        </dialog>
+
+        <script src="gallery.js"></script>
+
+    </body>
+</html>

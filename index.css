@@ -1,0 +1,123 @@
+/**
+    Emelly Torres
+    CS 310 - Final Presentation
+**/
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Dongle&display=swap');
+
+
+/* header */
+
+header {
+    text-align: center;
+    background-color: #5A384B;
+}
+
+.home-header {
+    color: #9b6f88;
+    margin: -8px;
+    padding: 200px 20px;
+    
+}
+
+.home-header h1 {
+    font-size: 100px;
+    letter-spacing: 3px;
+    margin-top: -5%;
+    margin-bottom: -30px;
+    font-family: "Coiny", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.home-header h2 {
+    letter-spacing: 3px;
+    margin: -10px;
+    font-family: "Dongle", sans-serif;
+    font-size: 45px;
+}
+
+.home-header h3 {
+    letter-spacing: 2px;
+    font-family: "Dongle", sans-serif;
+    font-size: 30px;
+    margin-top: -10px;
+}
+
+
+.project-header {
+    padding: 20px;
+    color: #9b6f88;
+    margin: -8px;    
+}
+
+.project-header h1 {
+    font-size: 50px;
+    letter-spacing: 3px;
+    font-family: "Coiny", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.project-header h2 {
+    letter-spacing: 3px;
+    margin-top: -3%;
+    margin-bottom: -1%;
+    font-family: "Dongle", sans-serif;
+    font-size: 45px;
+}
+
+.project-header h3 {
+    letter-spacing: 3px;
+    font-family: "Dongle", sans-serif;
+    font-size: 45px;
+}
+
+.home-header pre {
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-top: -1%;
+    margin-bottom: -5%;
+}
+
+.project-header p {
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 2px;
+  
+}
+
+/*background*/
+
+body {
+    background-color: #a5ac65;
+    margin: 0;
+}
+
+/* nav bar */
+
+.nav {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    padding: 0px;
+    margin: 0px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav a {
+    background-color: #5A384B;
+    color: #9b6f88;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-family: "Coiny", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    margin: -10px;
+    flex: 1;
+    text-align: center;
+}
+
+.nav a:hover {
+    background-color: #9b6f88;
+    color: #5A384B;
+}   
